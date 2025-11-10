@@ -1,0 +1,64 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: white;
+    font-family: sans-serif;
+    overflow-x: hidden;
+}
+
+.container{
+
+    margin: 50px;
+    border: 15px double green;
+    padding: 30px;
+    align-items: center;
+    text-align: center;
+    background-color: bisque;
+    border-radius: 50px;
+}
+
+.htmlhead{
+    font-size: 52px;
+    color: blueviolet;
+    font-weight: 900;
+}
+
+.htmlhead:hover{
+    color: aqua;
+    transform: translateY(-40px);
+}
+
+.htmlpara{
+    color: chartreuse;
+    font-size: 36px;
+    margin: 20px;
+    text-align: left;
+    text-decoration: underline;
+    text-decoration-color: blue;
+    
+}
+
+.csshead{
+    font-size: 52px;
+    color: blueviolet;
+    font-weight: 900;
+}
+
+.csshead:hover{
+    color: aqua;
+    transform: translateY(-40px);
+}
+
+.csspara{
+    color: chartreuse;
+    font-size: 36px;
+    margin: 20px;
+    text-align: left;
+    text-decoration: underline;
+    text-decoration-color: blue;
+    
+}
